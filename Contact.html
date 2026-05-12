@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elden_Ring.contact</title>
+    <link rel="Stylesheet" href="Style.css">
+    <link rel="icon" type="images/x-icon" href="Pictures/Untitled design.png">
+    <script src="Script.js"></script>
+    <style>
+        main{
+            background-image:url(Pictures/Nokron.jpg);
+        }
+        #Background{
+            width:100%;
+            height: 100%;
+            display:flex;
+            justify-content: center;
+            align-items: center;
+        }
+        #contact{
+            border-style:solid;
+            padding:20px;
+            margin-bottom:20px;
+            background-color:rgba(69, 69, 69,0.8);
+            color:white;
+        }
+    </style>
+</head>
+<body>
+    <div class="body">
+        <header id="Head">
+            <img id="Toolbar" src="Pictures/Toolbar.png" width="50px" height="50px" onclick="Toolbar()">
+            <table>
+                <tr>
+                    <td id="indexIMG"><img src="Pictures/Home_Icon.jpg" height="50px" width="50px" onclick="Toolbar()"></td>
+                    <td id="indexLNK"></td>
+                </tr>
+                <tr>
+                    <td id="buildIMG"><img src="Pictures/Helmet.svg" width="50px" onclick="Toolbar()"></td>
+                    <td id="buildLNK"></td>
+                </tr>
+                <tr>
+                    <td id="routeIMG"><img src="Pictures/Compass.jpg" height="50px" width="50px" onclick="Toolbar()"></td>
+                    <td id="routeLNK"></td>
+                </tr>
+                <tr>
+                    <td id="weaponIMG"><img src="Pictures/Sword.jpg" width="50px" onclick="Toolbar()"></td>
+                    <td id="weaponLNK"></td>
+                </tr>
+                <tr>
+                    <td id="sorceryIMG"><img src="Pictures/Sorcery.jpg" width="50px" onclick="Toolbar()"></td>
+                    <td id="sorceryLNK"></td>
+                </tr>
+                <tr>
+                    <td id="incantIMG"><img src="Pictures/Incant.webp" width="50px" onclick="Toolbar()"></td>
+                    <td id="incantLNK"></td>
+                </tr>
+            </table>
+            <img id="Brand" src="Pictures/Bryan-Brand.png" width="40px" height="40px">
+        </header>
+        <main>
+            <div id="Title">
+                <p>-</p>
+                <h3>\ Elden Ring Website /</h3>
+                <p>-</p>
+            </div>
+            <div id="Background">
+                <div id="contact">
+                    <div class="This">
+                        <input type="text" id="name" placeholder="Enter your name">
+                        <input type="email" id="email" placeholder="placeholder@gmail.com">
+                    </div>
+                    <div class="Issues">
+                        <h4>What type of issue?</h4>
+                        <input type="radio" id="Info" value="Info" name="R" onclick="textarea(0)">
+                        <label for="Info">The Information</label><br>
+                        <input type="radio" id="Other" value="Other" name="R" onclick="textarea(1)">
+                        <label for="Other">Another Reason</label><br>
+                    </div>
+                    <div id="area"></div>
+                    <br><input type="submit" onclick="SubmitEvenT()">
+                </div>
+            </div>
+        </main>
+    </div>
+        <footer>
+            <p>All rights not <i>reserved</i>.</p>
+        </footer>
+</body>
+<script>
+    links = [
+        "indexLNK",
+        "buildLNK",
+        "routeLNK",
+        "weaponLNK",
+        "sorceryLNK",
+        "incantLNK",
+    ]
+    sites = [
+        "Index",
+        "Builds",
+        "Route",
+        "Weapon_Types",
+        "Sorceries",
+        "Incantations",
+    ]
+</script>
+</html>

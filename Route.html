@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elden_Ring.routes</title>
+    <link rel="Stylesheet" href="Style.css">
+    <link rel="icon" type="images/x-icon" href="Pictures/Compass.jpg">
+    <script src="Script.js"></script>
+    <style>
+        #iframe {
+            height:100%;
+            width:100%;
+        }
+    </style>
+</head>
+<body>
+    <div class="body">
+        <header id="Head">
+            <img id="Toolbar" src="Pictures/Toolbar.png" width="50px" height="50px" onclick="Toolbar()">
+            <table>
+                <tr>
+                    <td id="indexIMG"><img src="Pictures/Home_Icon.jpg" height="50px" width="50px" onclick="Toolbar()"></td>
+                    <td id="indexLNK"></td>
+                </tr>
+                <tr>
+                    <td id="buildIMG"><img src="Pictures/Helmet.svg" width="50px" onclick="Toolbar()"></td>
+                    <td id="buildLNK"></td>
+                </tr>
+                <tr>
+                    <td id="weaponIMG"><img src="Pictures/Sword.jpg" width="50px" onclick="Toolbar()"></td>
+                    <td id="weaponLNK"></td>
+                </tr>
+                <tr>
+                    <td id="sorceryIMG"><img src="Pictures/Sorcery.jpg" width="50px" onclick="Toolbar()"></td>
+                    <td id="sorceryLNK"></td>
+                </tr>
+                <tr>
+                    <td id="incantIMG"><img src="Pictures/Incant.webp" width="50px" onclick="Toolbar()"></td>
+                    <td id="incantLNK"></td>
+                </tr>
+                <tr>
+                    <td id="contactIMG"><img src="Pictures/Contact.png" width="50px" onclick="Toolbar()"></td>
+                    <td id="contactLNK"></td>
+                </tr>
+            </table>
+            <img id="Brand" src="Pictures/Bryan-Brand.png" width="40px" height="40px">
+        </header>
+        <main>
+            <div id="Title">
+                <p>-</p>
+                <h3>\ Elden Ring Website /</h3>
+                <p>-</p>
+            </div>
+            <div id="iframe">
+                <iframe src="https://mapgenie.io/elden-ring/maps/the-lands-between" width="100%" height="100%" frameborder="0"></iframe>
+            </div>
+        </main>
+    </div>
+        <footer>
+            <p>All rights not <i>reserved</i>.</p>
+        </footer>
+</body>
+<script>
+    links = [
+        "indexLNK",
+        "buildLNK",
+        "weaponLNK",
+        "sorceryLNK",
+        "incantLNK",
+        "contactLNK"
+    ]
+    sites = [
+        "Index",
+        "Builds",
+        "Weapon_Types",
+        "Sorceries",
+        "Incantations",
+        "Contact"
+    ]
+</script>
+</html>

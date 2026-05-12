@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="Script.js"></script>
+    <link rel="icon" type="images/x-icon" href="Pictures/Bryan-Brand.png">
+    <title>CAPTCHA</title>
+    <style>
+        * {
+            margin:0;
+        }
+        body{
+            display:flex;
+            flex-direction:column;
+            align-items:center;
+            justify-content: space-around;
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-position:center;
+            background-image:url(Pictures/Home_Icon.jpg);
+            height:100vh;
+        }
+        #CAPTCHA, #COOKIES{
+            padding:10px;
+            display:flex;
+            align-items:center;
+            border-style:solid;
+            border-color:rgb(74, 74, 74);
+            border-width:4px;
+            background-color:rgba(255, 255, 255,0.9);
+        }
+        #CAPTCHAT{
+            background-color: rgba(74, 74, 74, 0.8);
+            padding:10px;
+            border-style:solid;
+            border-width:3px;
+            color:white;
+            height:35px;
+        }
+        #CAPTCHAI{
+            display:flex;
+            justify-content:center;
+        }
+        #CAPTCHAI textarea{
+            height:35px;
+            padding:10px;
+            border-style:solid;
+            border-width:3px;
+            border-color:rgb(74, 74, 74);
+            background-color:rgba(255, 255, 255, 0.8);
+            text-overflow: clip;
+            resize:none;
+        }
+        #CAPTCHAI button{
+            height:60px;
+            padding:10px;
+            align-self:center;
+            border-style:solid;
+            border-width:3px;
+            border-color:white;
+            border-left:none;
+            background-color:rgba(74, 74, 74, 0.8);
+            color:white;
+        }
+        #CapSum:hover {
+            cursor:pointer;
+        }
+        #COOKIES button{
+            background-color:rgba(74, 74, 74, 0.8);
+            color:white;
+            border-color: white;
+            border-style:solid;
+            border-width:3px;
+            padding:6px;
+        }
+        #CAPTCHAI button:hover, #COOKIES button:hover{
+            border-color:rgba(74, 74, 74);
+            background-color:white;
+            color:black;
+            cursor:pointer;
+        }
+    </style>
+</head>
+<body>
+    <div id="CAPTCHA">
+        <div id="CAPTCHAT">
+            <p>CAPTCHA Test:</p>
+            <div id="CapSum" onclick="parse()">Click here for Question!</div>
+        </div>
+        <div id="CAPTCHAI">
+            <textarea rows="2" cols="20" placeholder="Enter Your Answer Here..." id="Answer"></textarea>
+            <button onclick="Submit()">Submit</button>
+        </div>
+    </div>
+    <div id="COOKIES">
+        <h3>Accept all cookies? </h3>
+        <button onclick="Accept()">Accept</button>
+    </div>
+</body>
+<script></script>
+</html>

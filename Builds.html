@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elden_Ring.builds</title>
+    <link rel="Stylesheet" href="Style.css">
+    <link rel="icon" type="images/x-icon" href="Pictures/Helmet.svg">
+    <script src="Script.js"></script>
+    <style>
+        main{
+            background-image:url(Pictures/Background_Build.jpg)
+        }
+        main #Explain {
+            max-width:400px;
+            background-color:rgb(60, 60, 60, 0.6);
+            color:rgb(249, 249, 144);
+            padding:30px;
+        }
+        main #Explain .Paradise {
+            color:rgb(228, 213, 0);
+            background-color:rgba(46, 46, 30, 0.6);
+            padding:4px;
+        }
+        #Selection {
+            color:black;
+            background-color:rgb(255, 255, 190);
+            border-color:rgb(228, 213, 0);
+            border-width:3px;
+            border-radius:10px;
+            padding:5px;
+            font-weight:bolder;
+        }
+        #BLDS li{
+            background-color:rgba(0, 0, 0, 0.5);
+            margin-bottom:5px;
+            padding:10px;
+            font-weight:bolder;
+        }
+    </style>
+</head>
+<body>
+    <div class="body">
+        <header id="Head">
+            <img id="Toolbar" src="Pictures/Toolbar.png" width="50px" height="50px" onclick="Toolbar()">
+            <table>
+                <tr>
+                    <td id="indexIMG"><img src="Pictures/Home_Icon.jpg" height="50px" width="50px" onclick="Toolbar()"></td>
+                    <td id="indexLNK"></td>
+                </tr>
+                <tr>
+                    <td id="routeIMG"><img src="Pictures/Compass.jpg" height="50px" width="50px" onclick="Toolbar()"></td>
+                    <td id="routeLNK"></td>
+                </tr>
+                <tr>
+                    <td id="weaponIMG"><img src="Pictures/Sword.jpg" width="50px" onclick="Toolbar()"></td>
+                    <td id="weaponLNK"></td>
+                </tr>
+                <tr>
+                    <td id="sorceryIMG"><img src="Pictures/Sorcery.jpg" width="50px" onclick="Toolbar()"></td>
+                    <td id="sorceryLNK"></td>
+                </tr>
+                <tr>
+                    <td id="incantIMG"><img src="Pictures/Incant.webp" width="50px" onclick="Toolbar()"></td>
+                    <td id="incantLNK"></td>
+                </tr>
+                <tr>
+                    <td id="contactIMG"><img src="Pictures/Contact.png" width="50px" onclick="Toolbar()"></td>
+                    <td id="contactLNK"></td>
+                </tr>
+            </table>
+            <img id="Brand" src="Pictures/Bryan-Brand.png" width="40px" height="40px">
+        </header>
+        <main>
+            <div id="Title">
+                <p>-</p>
+                <h3>\ Elden Ring Website /</h3>
+                <p>-</p>
+            </div>
+            <div id="Explain">
+                <h3>Build Explanations:</h3>
+                <div id="build">
+                    <ul id="BLDS">
+                        <li id="STR">
+                            <h5 onclick="Build(0)">Strength Builds</h5>
+                            <div id="Insert1" class="IN"></div>
+                        </li>
+                        <li id="DEX">
+                            <h5 onclick="Build(1)">Dexterity Builds</h5>
+                            <div id="Insert2" class="IN"></div>
+                        </li>
+                        <li id="FAI">
+                            <h5 onclick="Build(2)">Faith Builds</h5>
+                            <div id="Insert3" class="IN"></div>
+                        </li>
+                        <li id="INT">
+                            <h5 onclick="Build(3)">Intelligence Builds</h5>
+                            <div id="Insert4" class="IN"></div>
+                        </li>
+                        <li id="ARC">
+                            <h5 onclick="Build(4)">Arcane Builds</h5>
+                            <div id="Insert5" class="IN"></div>
+                        </li>
+                    </ul>
+                </div>
+                <div class="Paradise">
+                    <p id="paragraph">Select a build type, and I will explain it!</p>
+                </div>
+            </div>
+        </main>
+    </div>
+        <footer>
+            <p>All rights not <i>reserved</i>.</p>
+        </footer>
+</body>
+<script>
+    links = [
+        "indexLNK",
+        "routeLNK",
+        "weaponLNK",
+        "sorceryLNK",
+        "incantLNK",
+        "contactLNK"
+    ]
+    sites = [
+        "Index",
+        "Route",
+        "Weapon_Types",
+        "Sorceries",
+        "Incantations",
+        "Contact"
+    ]
+</script>
+</html>

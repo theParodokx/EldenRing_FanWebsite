@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elden_Ring.incantations</title>
+    <link rel="Stylesheet" href="Style.css">
+    <link rel="icon" type="images/x-icon" href="Pictures/Incant.webp">
+    <script src="Script.js"></script>
+    <style>
+        main{
+            background-image:url(Pictures/Erdtree_Bridge.avif)
+        }
+        #content{
+            display:flex;
+            flex-direction:column;
+            align-items: center;
+            width:100%;
+            height:100%;
+            justify-content:space-between;
+        }
+        #Background{
+            background-color:rgba(47, 38, 27, 0.5);
+            width:100%;
+            display:flex;
+            justify-content: center;
+        }
+        #select{
+            display:flex;
+            justify-content:center;
+            background-color:white;
+            border-style: solid;
+            border-color:rgb(88, 65, 7);
+            width:min-content;
+            border-width:3px;
+            border-radius: 5px;
+        }
+        #IncantSel{
+           border-style: none;
+           background-color:rgb(255, 230, 69);
+           appearance: none; 
+           text-align:center;
+           min-width:100px;
+           width:min-content;
+           color:rgb(88, 65, 7);
+           font-weight: bolder;
+        }
+        #SrcParagraph{
+            max-width:400px;
+            background-color:rgba(47, 38, 27, 0.8);
+            padding: 20px;;
+            color:white;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <div class="body">
+        <header id="Head">
+            <img id="Toolbar" src="Pictures/Toolbar.png" width="50px" height="50px" onclick="Toolbar()">
+            <table>
+                <tr>
+                    <td id="indexIMG"><img src="Pictures/Home_Icon.jpg" height="50px" width="50px" onclick="Toolbar()"></td>
+                    <td id="indexLNK"></td>
+                </tr>
+                <tr>
+                    <td id="buildIMG"><img src="Pictures/Helmet.svg" width="50px" onclick="Toolbar()"></td>
+                    <td id="buildLNK"></td>
+                </tr>
+                <tr>
+                    <td id="routeIMG"><img src="Pictures/Compass.jpg" height="50px" width="50px" onclick="Toolbar()"></td>
+                    <td id="routeLNK"></td>
+                </tr>
+                <tr>
+                    <td id="weaponIMG"><img src="Pictures/Sword.jpg" width="50px" onclick="Toolbar()"></td>
+                    <td id="weaponLNK"></td>
+                </tr>
+                <tr>
+                    <td id="sorceryIMG"><img src="Pictures/Sorcery.jpg" width="50px" onclick="Toolbar()"></td>
+                    <td id="sorceryLNK"></td>
+                </tr>
+                <tr>
+                    <td id="contactIMG"><img src="Pictures/Contact.png" width="50px" onclick="Toolbar()"></td>
+                    <td id="contactLNK"></td>
+                </tr>
+            </table>
+            <img id="Brand" src="Pictures/Bryan-Brand.png" width="40px" height="40px">
+        </header>
+        <main>
+            <div id="Title">
+                <p>-</p>
+                <h3>\ Elden Ring Website /</h3>
+                <p>-</p>
+            </div>
+            <div id="content">
+                <div id="Background">
+                    <div id="select"> 
+                        <select id="IncantSel" name="incantChoice" onchange="Incantation()">
+                            <option value="Pictures/Spells/Erdtree.webp">Erdtree</option>
+                            <option value="Pictures/Spells/Bestial.jpg">Bestial</option>
+                            <option value="Pictures/Spells/Dragon_Cult.webp">Dragon Cult</option>
+                            <option value="Pictures/Spells/Fire_Monk.png">Fire Monk</option>
+                            <option value="Pictures/Spells/Golden_Order.webp">Golden Order</option>
+                            <option value="Pictures/Spells/God_Slayer.webp">God Slayer</option>
+                            <option value="Pictures/Spells/Blood_Flame.png">Blood Flame</option>
+                            <option value="Pictures/Spells/Fire_Giant.png">Fire Giant</option>
+                            <option value="Pictures/Spells/Frenzied_Flame.png">Frenzied Flame</option>
+                            <option value="Pictures/Spells/dragon_communion.png">Dragon Communion</option>
+                        </select>
+                        <img src="Pictures/Spells/Erdtree.webp" id="SrcIMG" height="100px">
+                    </div>
+                </div>
+                <p id="SrcParagraph">Erdtree Incantations contain all of the healing spells in the game, along with some other generically useful spells!</p>
+                <div></div>
+                <div></div>
+            </div>
+        </main>
+    </div>
+        <footer>
+            <p>All rights not <i>reserved</i>.</p>
+        </footer>
+</body>
+<script>
+    links = [
+        "indexLNK",
+        "buildLNK",
+        "routeLNK",
+        "weaponLNK",
+        "sorceryLNK",
+        "contactLNK"
+    ]
+    sites = [
+        "Index",
+        "Builds",
+        "Route",
+        "Weapon_Types",
+        "Sorceries",
+        "Contact"
+    ]
+</script>
+</html>v

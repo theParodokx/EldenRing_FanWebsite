@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="Stylesheet" href="Style.css">
+    <script src="Script.js"></script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elden_Ring.index</title>
+    <link rel="icon" type="images/x-icon" href="Pictures/Untitled design.png">
+    <style>
+        main {
+            background-image:url(Pictures/Elden_Ring.jpg)
+        }
+        main #Paragraph {
+            max-width:400px;
+            background-color:rgb(60, 60, 60, 0.6);
+            color:rgb(249, 249, 144);
+            padding:30px;
+        }
+        main #Tutorial {
+            background-color:rgb(174, 140, 0, 0.6);
+            color:white;
+            padding:7px;
+            width:min-content
+        }
+    </style>
+</head>
+<body>
+    <div class="body">
+        <header id="Head">
+            <img id="Toolbar" src="Pictures/Toolbar.png" width="50px" height="50px" onclick="Toolbar()">
+            <table>
+                <tr>
+                    <td id="buildIMG"><img src="Pictures/Helmet.svg" width="50px" onclick="Toolbar()"></td>
+                    <td id="buildLNK"></td>
+                </tr>
+                <tr>
+                    <td id="routeIMG"><img src="Pictures/Compass.jpg" height="50px" width="50px" onclick="Toolbar()"></td>
+                    <td id="routeLNK"></td>
+                </tr>
+                <tr>
+                    <td id="weaponIMG"><img src="Pictures/Sword.jpg" width="50px" onclick="Toolbar()"></td>
+                    <td id="weaponLNK"></td>
+                </tr>
+                <tr>
+                    <td id="sorceryIMG"><img src="Pictures/Sorcery.jpg" width="50px" onclick="Toolbar()"></td>
+                    <td id="sorceryLNK"></td>
+                </tr>
+                <tr>
+                    <td id="incantIMG"><img src="Pictures/Incant.webp" width="50px" onclick="Toolbar()"></td>
+                    <td id="incantLNK"></td>
+                </tr>
+                <tr>
+                    <td id="contactIMG"><img src="Pictures/Contact.png" width="50px" onclick="Toolbar()"></td>
+                    <td id="contactLNK"></td>
+                </tr>
+            </table>
+            <img id="Brand" src="Pictures/Bryan-Brand.png" width="40px" height="40px">
+        </header>
+        <main>
+            <div id="Title">
+                <p>-</p>
+                <h3>\ Elden Ring Website /</h3>
+                <p>-</p>
+            </div>
+            <div id="Paragraph">
+                <p>Elden ring is a wonderful world filled with bosses, adventure, and more!</p>
+                <p>On this website, discover optimal builds, routes, weapons, and more!</p>
+            </div>
+            <div id="Tutorial">
+                <p>Here is some tutorials you could use:</p>
+                <div id="Video">
+                    <iframe width="250" height="140" src="https://www.youtube.com/embed/SPIZxuH6xrY?si=nk8y9lpwFvgz6LDk" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    <iframe width="250" height="140" src="https://www.youtube.com/embed/PN7YFKHOR9Y?si=R9Yi7h07D2ra0FVa" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                </div>
+            </div>
+        </main>
+        <p></p>
+    </div>
+    <footer>
+        <p>All rights not <i>reserved</i>.</p>
+    </footer>
+</body>
+<script>
+    links = [
+        "buildLNK",
+        "routeLNK",
+        "weaponLNK",
+        "sorceryLNK",
+        "incantLNK",
+        "contactLNK"
+    ]
+    sites = [
+        "Builds",
+        "Route",
+        "Weapon_Types",
+        "Sorceries",
+        "Incantations",
+        "Contact"
+    ]
+</script>
+</html>

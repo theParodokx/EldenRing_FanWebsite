@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elden_Ring.sorceries</title>
+    <link rel="Stylesheet" href="Style.css">
+    <link rel="icon" type="images/x-icon" href="Pictures/Sorcery.jpg">
+    <script src="Script.js"></script>
+    <style>
+        main{
+            background-image:url(Pictures/Moonlight_Alter.webp)
+        }
+        #content{
+            display:flex;
+            flex-direction:column;
+            align-items: center;
+            width:100%;
+            height:100%;
+            justify-content:space-between;
+        }
+        #Background{
+            background-color:rgba(29, 27, 47, 0.5);
+            width:100%;
+            display:flex;
+            justify-content: center;
+        }
+        #select{
+            display:flex;
+            justify-content:center;
+            background-color:white;
+            border-style: solid;
+            border-color:rgb(88, 65, 7);
+            width:min-content;
+            border-width:3px;
+            border-radius: 5px;
+        }
+        #SorcerySel{
+           border-style: none;
+           background-color:aliceblue;
+           appearance: none; 
+           text-align:center;
+           min-width:100px;
+           color:rgb(88, 65, 7);
+           font-weight: bolder;
+        }
+        #SrcParagraph{
+            max-width:400px;
+            background-color:rgba(29, 27, 47, 0.8);
+            padding: 20px;;
+            color:white;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <div class="body">
+        <header id="Head">
+            <img id="Toolbar" src="Pictures/Toolbar.png" width="50px" height="50px" onclick="Toolbar()">
+            <table>
+                <tr>
+                    <td id="indexIMG"><img src="Pictures/Home_Icon.jpg" height="50px" width="50px" onclick="Toolbar()"></td>
+                    <td id="indexLNK"></td>
+                </tr>
+                <tr>
+                    <td id="buildIMG"><img src="Pictures/Helmet.svg" width="50px" onclick="Toolbar()"></td>
+                    <td id="buildLNK"></td>
+                </tr>
+                <tr>
+                    <td id="routeIMG"><img src="Pictures/Compass.jpg" height="50px" width="50px" onclick="Toolbar()"></td>
+                    <td id="routeLNK"></td>
+                </tr>
+                <tr>
+                    <td id="weaponIMG"><img src="Pictures/Sword.jpg" width="50px" onclick="Toolbar()"></td>
+                    <td id="weaponLNK"></td>
+                </tr>
+                <tr>
+                    <td id="incantIMG"><img src="Pictures/Incant.webp" width="50px" onclick="Toolbar()"></td>
+                    <td id="incantLNK"></td>
+                </tr>
+                <tr>
+                    <td id="contactIMG"><img src="Pictures/Contact.png" width="50px" onclick="Toolbar()"></td>
+                    <td id="contactLNK"></td>
+                </tr>
+            </table>
+            <img id="Brand" src="Pictures/Bryan-Brand.png" width="40px" height="40px">
+        </header>
+        <main>
+            <div id="Title">
+                <p>-</p>
+                <h3>\ Elden Ring Website /</h3>
+                <p>-</p>
+            </div>
+            <div id="content">
+                <div id="Background">
+                    <div id="select">
+                        <select id="SorcerySel" name="SorceryChoice" onchange="Sorcery()">
+                            <option value="Pictures/Spells/Glintstone.jpg">Glintstone</option>
+                            <option value="Pictures/Spells/Carian.png">Carian</option>
+                            <option value="Pictures/Spells/Gravity.jpg">Gravity</option>
+                            <option value="Pictures/Spells/Full_Moon.jpg">Full Moon</option>
+                            <option value="Pictures/Spells/Death.jpg">Death</option>
+                            <option value="Pictures/Spells/Magma.jpg">Magma</option>
+                            <option value="Pictures/Spells/Thorn.jpg">Thorn</option>
+                            <option value="Pictures/Spells/Night.jpg">Night</option>
+                            <option value="Pictures/Spells/Primeval.jpg">Primevil</option>
+                        </select>
+                        <img src="Pictures/Spells/Glintstone.jpg" id="SrcIMG" height="100px">
+                    </div>
+                </div>
+                <p id="SrcParagraph">Glintstone Sorcery is the generic spell type that includes a mountain of useful spells, but little in the way of buffs.</p>
+                <div></div>
+                <div></div>
+            </div>
+        </main>
+    </div>
+        <footer>
+            <p>All rights not <i>reserved</i>.</p>
+        </footer>
+</body>
+<script>
+    links = [
+        "indexLNK",
+        "buildLNK",
+        "routeLNK",
+        "weaponLNK",
+        "incantLNK",
+        "contactLNK"
+    ]
+    sites = [
+        "Index",
+        "Builds",
+        "Route",
+        "Weapon_Types",
+        "Incantations",
+        "Contact"
+    ]
+</script>
+</html>
